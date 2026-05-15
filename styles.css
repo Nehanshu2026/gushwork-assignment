@@ -7,7 +7,9 @@
 
 body{
   font-family:Arial, sans-serif;
+  overflow-x:hidden;
 }
+
 
 img{
   width:100%;
@@ -2264,6 +2266,10 @@ footer {
     gap: 16px;
   }
 
+    .specifications-title{
+    font-size:32px;
+  }
+
 }
 
 
@@ -2341,7 +2347,7 @@ footer {
 
   /* ===== SECTION 2 - SPECS ===== */
   .specifications-title {
-    font-size: 32px;
+    font-size: 28px;
   }
 
   /* ===== SECTION 3 - FEATURES ===== */
@@ -2353,13 +2359,25 @@ footer {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
+   .section2{
+    padding-top:48px;
+    padding-bottom:48px;
+  }
 
+ .spec-header div,
+  .spec-param,
+  .spec-value{
+    padding:12px 14px;
+    font-size:13px;
+  }
   /* ===== SECTION 4 - FAQ ===== */
   .faq-title {
     font-size: 32px;
   }
 
- 
+   .specifications-description{
+    font-size:15px;
+  }
   .faq-mail {
     flex-direction: column;
     gap: 16px;
@@ -2606,6 +2624,7 @@ footer {
     display: none;
   }
 }
+
 
 
 /* =========================
@@ -2936,5 +2955,7 @@ footer {
     width: 220px;
     height: 280px;
   }
+
+
 
 }
